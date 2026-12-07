@@ -23,25 +23,25 @@
   /* ---------- HERO ---------- */
   .hero{position:relative;overflow:hidden;text-align:center;color:var(--white);
     background:radial-gradient(120% 80% at 50% 0%,#1d6a50 0%,var(--green) 55%,#082419 100%);
-    padding:46px 24px 70px}
-  .hero::before{content:"";position:absolute;inset:14px 14px 40px;border:1px solid rgba(212,174,98,.45);pointer-events:none;z-index:2}
+    padding:30px 24px 48px}
+  .hero::before{content:"";position:absolute;inset:12px 12px 30px;border:1px solid rgba(212,174,98,.45);pointer-events:none;z-index:2}
   .snow{position:absolute;inset:0;pointer-events:none;z-index:1}
   .snow i{position:absolute;top:-12px;color:#fff;opacity:.85;font-style:normal;animation:fall linear infinite}
   @keyframes fall{to{transform:translateY(560px) rotate(240deg)}}
-  .hero > *:not(.snow){position:relative;z-index:3}
-  .star{width:34px;height:34px;margin:0 auto 10px;fill:var(--gold)}
+  .hero > *:not(.snow):not(.hills){position:relative;z-index:3}
+  .star{width:26px;height:26px;margin:0 auto 6px;fill:var(--gold)}
   .kicker{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2);font-weight:600}
-  .hero h1{font-family:'Playfair Display',serif;font-weight:800;font-size:50px;line-height:.98;text-transform:uppercase;margin:16px 0 4px;letter-spacing:.01em}
-  .hero h1 em{display:block;font-family:'Playfair Display',serif;font-style:italic;font-weight:500;text-transform:none;font-size:28px;color:var(--gold);margin-bottom:8px;letter-spacing:0}
-  .orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px auto;color:var(--gold)}
+  .hero h1{font-family:'Playfair Display',serif;font-weight:800;font-size:44px;line-height:.98;text-transform:uppercase;margin:10px 0 2px;letter-spacing:.01em}
+  .hero h1 em{display:block;font-family:'Playfair Display',serif;font-style:italic;font-weight:500;text-transform:none;font-size:24px;color:var(--gold);margin-bottom:4px;letter-spacing:0}
+  .orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px auto;color:var(--gold)}
   .orn::before,.orn::after{content:"";width:44px;height:1px;background:var(--gold)}
   .dates{font-size:15px;font-weight:500}
-  .dates strong{display:block;font-size:21px;font-weight:700;margin-top:4px;line-height:1.35}
-  .badge{display:inline-block;margin-top:26px;background:var(--red);color:#fff;font-weight:800;padding:14px 22px;border-radius:2px;box-shadow:0 8px 22px rgba(0,0,0,.3);line-height:1.15}
+  .dates strong{display:block;font-size:20px;font-weight:700;margin-top:2px;line-height:1.35}
+  .badge{display:inline-block;margin-top:16px;background:var(--red);color:#fff;font-weight:800;padding:9px 20px;border-radius:2px;box-shadow:0 8px 22px rgba(0,0,0,.3);line-height:1.15}
   .badge small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;opacity:.9}
-  .badge b{font-size:40px;letter-spacing:.01em}
-  .city{display:block;margin-top:22px;font-size:12px;letter-spacing:.32em;text-transform:uppercase;font-weight:700;color:var(--gold2)}
-  .hills{position:absolute;left:0;right:0;bottom:-1px;height:44px;z-index:2}
+  .badge b{font-size:34px;letter-spacing:.01em}
+  .city{display:block;margin-top:14px;font-size:12px;letter-spacing:.32em;text-transform:uppercase;font-weight:700;color:var(--gold2)}
+  .hills{position:absolute;left:0;right:0;bottom:-1px;height:32px;z-index:2}
 
   /* ---------- INTRO ---------- */
   .intro{padding:34px 26px 26px;text-align:center}
